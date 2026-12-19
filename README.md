@@ -1,29 +1,41 @@
 <div align="center">
-  <h1>Prem Nivas</h1>
-  <p><strong>AI & Data Science Undergraduate • Software & ML Engineer</strong></p>
-  <p>
-    <a href="https://linkedin.com"><img src="https://shields.io" /></a>
-    <a href="https://leetcode.com"><img src="https://shields.io" /></a>
-    <a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://shields.io" /></a>
-  </p>
+
+# 👋 Hi, I'm Prem Nivas
+
+### 🚀 AI & Data Science Undergraduate | Java & Python Developer | Cloud & ML Enthusiast
+
+<p>
+  <a href="https://linkedin.com" target="_blank">
+    <img src="https://shields.io" alt="LinkedIn" />
+  </a>
+  <a href="https://leetcode.com" target="_blank">
+    <img src="https://shields.io" alt="LeetCode" />
+  </a>
+  <a href="mailto:YOUR_EMAIL@gmail.com">
+    <img src="https://shields.io" alt="Email" />
+  </a>
+</p>
+
+<img src="https://demolab.com" alt="Typing SVG" />
+
 </div>
 
 ---
 
-## 🏅 Featured AWS Credentials
+## 🏅 Verified AWS Credentials
 
 <div align="center">
   <table>
     <tr>
       <td align="center" width="50%">
-        <img src="./genai-badge.png" width="150" alt="AWS Generative AI" /><br />
+        <img src="./genai-badge.png" width="150" alt="AWS Academy Generative AI Foundations" /><br />
         <strong>AWS Academy: Generative AI Foundations</strong><br />
-        <sub>Amazon Web Services • Trained</sub>
+        <sub><em>Amazon Web Services • Trained</em></sub>
       </td>
       <td align="center" width="50%">
-        <img src="./ai-practitioner-badge.png" width="150" alt="AWS AI Practitioner" /><br />
+        <img src="./ai-practitioner-badge.png" width="150" alt="AWS SimuLearn AI Practitioner" /><br />
         <strong>AWS SimuLearn: AI Practitioner</strong><br />
-        <sub>Amazon Web Services • Trained</sub>
+        <sub><em>Amazon Web Services • Trained</em></sub>
       </td>
     </tr>
   </table>
@@ -31,47 +43,61 @@
 
 ---
 
-## 💫 Profile Overview
+## 💫 About Me
 
-- **Education:** Undergraduate in AI & Data Science (India)
-- **Core Focus:** Building scalable software, ML pipelines, and secure applications
-- **Current Studies:** Computer Networks, Cloud Architecture, DSA, and Cybersecurity
-- **Career Target:** Software Engineer / AI Engineer
-
----
-
-## 🛠 Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev" />
-</p>
-
-- **Programming & Querying:** Java, Python, C, SQL
-- **Analytics & ML:** Pandas, NumPy, Scikit-Learn, Matplotlib, Power BI
-- **Infrastructure & Tools:** MySQL, AWS, Linux, GitHub, VS Code
+- 🎓 **Education:** Undergraduate in Artificial Intelligence & Data Science (India)
+- 💻 **Core Focus:** Building intelligent, scalable software and data-driven applications
+- 🌱 **Currently Exploring:** Cloud Computing (AWS), Data Structures & Algorithms, Computer Networks, and Cybersecurity
+- 🎯 **Career Goal:** Software Engineer / AI Engineer
 
 ---
 
-## 🚀 Key Projects
+## 🛠 Technical Arsenal
 
-1. **Smart Lab Observation Verifier** — Desktop verification utility (`Python`, `Tkinter`, `MySQL`)
-2. **Hyper Secure System** — Low-level security tool (`Python`, `C`)
-3. **Smart Waste Management System** — Resource tracking platform (`Java`, `MySQL`)
-4. **Patient Health Analysis** — Clinical data modeling (`Python`, `Analytics`)
+<p align="center">
+  <img src="https://skillicons.dev" alt="Tech Stack Icons" />
+</p>
+
+| Category | Technologies & Tools |
+| :--- | :--- |
+| **Languages** | `Java` • `Python` • `C` • `SQL` |
+| **Data Science & ML** | `Pandas` • `NumPy` • `Scikit-Learn` • `Matplotlib` • `Power BI` |
+| **Database & Cloud** | `MySQL` • `AWS` • `Linux` • `GitHub` • `VS Code` |
 
 ---
 
-## 📊 Coding Metrics
+## 🚀 Featured Engineering Projects
+
+| Project | Tech Stack | Overview |
+| :--- | :--- | :--- |
+| **🧪 Smart Lab Observation Verifier** | `Python` • `Tkinter` • `MySQL` | Desktop application to automate and validate laboratory observation records. |
+| **🛡️ Hyper Secure System** | `Python` • `C` | System-level security utility focused on safe execution and protection. |
+| **♻️ Smart Waste Management System** | `Java` • `MySQL` | Database-backed platform designed to streamline waste tracking and resource management. |
+| **🏥 Patient Health Analysis** | `Python` • `Data Analytics` | Exploratory data analysis and predictive modeling on clinical patient datasets. |
+
+---
+
+## 📊 Coding & GitHub Analytics
 
 <p align="center">
-  <img height="165" src="https://vercel.app" />
-  <img height="165" src="https://vercel.app" />
+  <img height="165" src="https://vercel.app" alt="GitHub Stats" />
+  <img height="165" src="https://vercel.app" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://jacoblin.cool" />
+  <img height="165" src="https://demolab.com" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com" />
+  <img src="https://jacoblin.cool" alt="LeetCode Stats" />
+</p>
+
+<p align="center">
+  <img src="https://vercel.app" alt="GitHub Trophies" />
+</p>
+
+---
+
+<p align="center">
+  <img src="https://komarev.com" alt="Profile Views" />
 </p>
