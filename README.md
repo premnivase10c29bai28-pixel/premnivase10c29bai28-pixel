@@ -16,14 +16,14 @@
   <table>
     <tr>
       <td align="center" width="50%">
-        <img src="LINK_TO_GENERATIVE_AI_BADGE_IMAGE" width="160" alt="AWS Academy Generative AI Foundations Badge" />
+        <img src="https://githubusercontent.com" width="160" alt="AWS Academy Generative AI Foundations Badge" />
         <br />
         <strong>AWS Academy: Generative AI Foundations</strong>
         <br />
         <sub><em>Trained • Amazon Web Services</em></sub>
       </td>
       <td align="center" width="50%">
-        <img src="LINK_TO_AI_PRACTITIONER_BADGE_IMAGE" width="160" alt="AWS SimuLearn AI Practitioner Badge" />
+        <img src="https://githubusercontent.com" width="160" alt="AWS SimuLearn AI Practitioner Badge" />
         <br />
         <strong>AWS SimuLearn: AI Practitioner</strong>
         <br />
