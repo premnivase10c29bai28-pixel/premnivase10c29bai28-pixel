@@ -9,6 +9,27 @@
 </div>
 
 ---
+## 🏅 Verified AWS Credentials
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="50%">
+        <img src="./genai-badge.png" width="150" alt="AWS Academy Generative AI Foundations" /><br />
+        <strong>AWS Academy: Generative AI Foundations</strong><br />
+        <sub><em>Amazon Web Services • Trained</em></sub>
+      </td>
+      <td align="center" width="50%">
+        <img src="./ai-practitioner-badge.png" width="150" alt="AWS SimuLearn AI Practitioner" /><br />
+        <strong>AWS SimuLearn: AI Practitioner</strong><br />
+        <sub><em>Amazon Web Services • Trained</em></sub>
+      </td>
+    </tr>
+  </table>
+</div>
+
+---
+
 
 # 💫 About Me
 
